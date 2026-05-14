@@ -1,0 +1,78 @@
+{
+    "openapi": "3.1.0",
+    "info": {
+        "title": "Sleep & Movement API",
+        "version": "1.0.0"
+    },
+    "servers": [
+        {
+            "url": "https://bot-server-unisalento.apps.itz-khko0g.infra01-lb.dal14.techzone.ibm.com"
+        }
+    ],
+    "paths": {
+        "/health": {
+            "get": {
+                "summary": "{prefix} - Health",
+                "operationId": "{prefix}_health_health_get",
+                "responses": {
+                    "200": {
+                        "description": "Successful Response",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/reload": {
+            "post": {
+                "summary": "{prefix} - Reload Data",
+                "operationId": "{prefix}_reload_data_reload_post",
+                "responses": {
+                    "200": {
+                        "description": "Successful Response",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/get_sleep_data": {
+            "get": {
+                "summary": "{prefix} - Get Sleep Data",
+                "operationId": "{prefix}_get_sleep_data_get_sleep_data_get",
+                "responses": {
+                    "200": {
+                        "description": "Successful Response",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/get_movement_data": {
+            "get": {
+                "summary": "{prefix} - Get Movement Data",
+                "operationId": "{prefix}_get_movement_data_get_movement_data_get",
+                "responses": {
+                    "200": {
+                        "description": "Successful Response",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
